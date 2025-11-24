@@ -1,0 +1,41 @@
+.elemento-form{
+  padding: 4px 0;
+  border: none;
+  margin: 0;
+  background: transparent;
+  box-shadow: none;
+  gap: 4px;
+}
+
+.elemento-form label{
+  margin-bottom: 2px;
+  font-weight: bold;
+}
+
+.elemento-form input,
+.elemento-form textarea,
+.elemento-form select{
+  width: 100%;
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.text-titulopersonalizado {
+  color: #fa0000;
+  font-size: 1.2em;
+}
+
+.elemento-form-button{
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: black;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.elemento-form-button:hover{
+  opacity: .9;
+}
